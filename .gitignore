@@ -11,3 +11,10 @@ __pycache__/
 BITACORA.md
 .directory
 .stfolder/
+
+# Companeros de la carpeta scripts/Diagrama TAS (no van al repo)
+Diagrama TAS.py
+*.pdf
+TAS_con_limites_vista_previa.png
+/vista_previa_gui.png
+/vista_previa_estilo.png
