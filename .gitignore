@@ -1,0 +1,13 @@
+# PyInstaller
+build/
+dist/
+*.spec.bak
+
+# Python
+__pycache__/
+*.pyc
+
+# Archivos internos / del sistema
+BITACORA.md
+.directory
+.stfolder/
